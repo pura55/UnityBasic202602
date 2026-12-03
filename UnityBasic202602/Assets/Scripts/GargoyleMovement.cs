@@ -73,6 +73,7 @@ public class GargoyleMovement : MonoBehaviour
         }
 
         // Œv‘ª‚µ‚Ä‚¢‚é‰ñ“]—Ê‚ğ‰Šú‰»
+        rotation = transform.eulerAngles;
         currentRotationAmount = 0f;
         isTurn = true;
     }

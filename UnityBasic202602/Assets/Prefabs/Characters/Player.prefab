@@ -15,7 +15,6 @@ GameObject:
   - component: {fileID: 6132599521528581283}
   - component: {fileID: 5160702885172991969}
   - component: {fileID: 3451694349974651042}
-  - component: {fileID: 5492838609036226252}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -271,23 +270,6 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!320 &5492838609036226252
-PlayableDirector:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3869951152893793380}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_PlayableAsset: {fileID: 11400000, guid: fa4891fe4d0d65445b12ef56b7168939, type: 2}
-  m_InitialState: 1
-  m_WrapMode: 2
-  m_DirectorUpdateMode: 1
-  m_InitialTime: 0
-  m_SceneBindings: []
-  m_ExposedReferences:
-    m_References: []
 --- !u!1 &6868114789679262835
 GameObject:
   m_ObjectHideFlags: 0
